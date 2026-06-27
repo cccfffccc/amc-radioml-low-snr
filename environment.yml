@@ -1,0 +1,12 @@
+name: amc-radioml
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - matplotlib
+  - scikit-learn
+  - tqdm
+  - pip
+  - pip:
+      - torch

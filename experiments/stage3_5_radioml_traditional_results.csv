@@ -1,0 +1,64 @@
+model,metric,snr_db,value
+Nearest Centroid,overall_accuracy,all,0.234848
+Nearest Centroid,accuracy_by_snr,-20,0.092121
+Nearest Centroid,accuracy_by_snr,-18,0.094545
+Nearest Centroid,accuracy_by_snr,-16,0.092727
+Nearest Centroid,accuracy_by_snr,-14,0.095758
+Nearest Centroid,accuracy_by_snr,-12,0.100000
+Nearest Centroid,accuracy_by_snr,-10,0.119394
+Nearest Centroid,accuracy_by_snr,-8,0.138182
+Nearest Centroid,accuracy_by_snr,-6,0.198182
+Nearest Centroid,accuracy_by_snr,-4,0.259394
+Nearest Centroid,accuracy_by_snr,-2,0.279394
+Nearest Centroid,accuracy_by_snr,0,0.373333
+Nearest Centroid,accuracy_by_snr,2,0.326061
+Nearest Centroid,accuracy_by_snr,4,0.326061
+Nearest Centroid,accuracy_by_snr,6,0.323030
+Nearest Centroid,accuracy_by_snr,8,0.293939
+Nearest Centroid,accuracy_by_snr,10,0.311515
+Nearest Centroid,accuracy_by_snr,12,0.312121
+Nearest Centroid,accuracy_by_snr,14,0.312121
+Nearest Centroid,accuracy_by_snr,16,0.320606
+Nearest Centroid,accuracy_by_snr,18,0.328485
+Gaussian NB,overall_accuracy,all,0.322364
+Gaussian NB,accuracy_by_snr,-20,0.089091
+Gaussian NB,accuracy_by_snr,-18,0.089091
+Gaussian NB,accuracy_by_snr,-16,0.091515
+Gaussian NB,accuracy_by_snr,-14,0.096364
+Gaussian NB,accuracy_by_snr,-12,0.098182
+Gaussian NB,accuracy_by_snr,-10,0.120000
+Gaussian NB,accuracy_by_snr,-8,0.166667
+Gaussian NB,accuracy_by_snr,-6,0.202424
+Gaussian NB,accuracy_by_snr,-4,0.312727
+Gaussian NB,accuracy_by_snr,-2,0.376970
+Gaussian NB,accuracy_by_snr,0,0.423636
+Gaussian NB,accuracy_by_snr,2,0.455758
+Gaussian NB,accuracy_by_snr,4,0.501212
+Gaussian NB,accuracy_by_snr,6,0.492121
+Gaussian NB,accuracy_by_snr,8,0.489091
+Gaussian NB,accuracy_by_snr,10,0.481818
+Gaussian NB,accuracy_by_snr,12,0.481818
+Gaussian NB,accuracy_by_snr,14,0.490909
+Gaussian NB,accuracy_by_snr,16,0.493939
+Gaussian NB,accuracy_by_snr,18,0.493939
+KNN k=15 subset,overall_accuracy,all,0.375000
+KNN k=15 subset,accuracy_by_snr,-20,0.096970
+KNN k=15 subset,accuracy_by_snr,-18,0.084848
+KNN k=15 subset,accuracy_by_snr,-16,0.104848
+KNN k=15 subset,accuracy_by_snr,-14,0.096970
+KNN k=15 subset,accuracy_by_snr,-12,0.127879
+KNN k=15 subset,accuracy_by_snr,-10,0.141818
+KNN k=15 subset,accuracy_by_snr,-8,0.203030
+KNN k=15 subset,accuracy_by_snr,-6,0.252727
+KNN k=15 subset,accuracy_by_snr,-4,0.333333
+KNN k=15 subset,accuracy_by_snr,-2,0.370909
+KNN k=15 subset,accuracy_by_snr,0,0.409091
+KNN k=15 subset,accuracy_by_snr,2,0.445455
+KNN k=15 subset,accuracy_by_snr,4,0.529091
+KNN k=15 subset,accuracy_by_snr,6,0.600606
+KNN k=15 subset,accuracy_by_snr,8,0.613939
+KNN k=15 subset,accuracy_by_snr,10,0.606061
+KNN k=15 subset,accuracy_by_snr,12,0.636970
+KNN k=15 subset,accuracy_by_snr,14,0.623636
+KNN k=15 subset,accuracy_by_snr,16,0.611515
+KNN k=15 subset,accuracy_by_snr,18,0.610303

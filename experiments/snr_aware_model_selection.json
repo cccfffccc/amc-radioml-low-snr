@@ -1,0 +1,151 @@
+{
+  "rows": [
+    {
+      "run_name": "cnn_baseline_quick",
+      "display_name": "CNN quick",
+      "overall": 0.49357575757575756,
+      "very_low_snr_le_minus12": 0.12787878787878787,
+      "low_snr_le_minus6": 0.21454545454545454,
+      "mid_snr_minus4_to_2": 0.5875757575757575,
+      "high_snr_ge_4": 0.7256060606060606,
+      "snr_0": 0.6309090909090909,
+      "snr_18": 0.7333333333333333
+    },
+    {
+      "run_name": "cnn_baseline_stronger",
+      "display_name": "CNN stronger",
+      "overall": 0.5169393939393939,
+      "very_low_snr_le_minus12": 0.10048484848484848,
+      "low_snr_le_minus6": 0.18477272727272728,
+      "mid_snr_minus4_to_2": 0.6453030303030303,
+      "high_snr_ge_4": 0.7849242424242424,
+      "snr_0": 0.7133333333333334,
+      "snr_18": 0.7812121212121212
+    },
+    {
+      "run_name": "cnn_low_snr_aug_quick",
+      "display_name": "Low-SNR weighted + aug",
+      "overall": 0.45966666666666667,
+      "very_low_snr_le_minus12": 0.10303030303030303,
+      "low_snr_le_minus6": 0.16795454545454547,
+      "mid_snr_minus4_to_2": 0.574090909090909,
+      "high_snr_ge_4": 0.6941666666666667,
+      "snr_0": 0.64,
+      "snr_18": 0.6963636363636364
+    },
+    {
+      "run_name": "cnn_low_snr_weighted_quick",
+      "display_name": "Low-SNR weighted",
+      "overall": 0.48824242424242426,
+      "very_low_snr_le_minus12": 0.12448484848484846,
+      "low_snr_le_minus6": 0.20962121212121212,
+      "mid_snr_minus4_to_2": 0.5910606060606061,
+      "high_snr_ge_4": 0.7154545454545455,
+      "snr_0": 0.6296969696969696,
+      "snr_18": 0.7242424242424242
+    },
+    {
+      "run_name": "cnn_curriculum_snr",
+      "display_name": "SNR curriculum",
+      "overall": 0.467030303030303,
+      "very_low_snr_le_minus12": 0.09090909090909091,
+      "low_snr_le_minus6": 0.11674242424242424,
+      "mid_snr_minus4_to_2": 0.6324242424242424,
+      "high_snr_ge_4": 0.7346212121212121,
+      "snr_0": 0.6975757575757576,
+      "snr_18": 0.7315151515151516
+    },
+    {
+      "run_name": "rescnn_baseline",
+      "display_name": "ResCNN baseline",
+      "overall": 0.5310303030303031,
+      "very_low_snr_le_minus12": 0.11309090909090909,
+      "low_snr_le_minus6": 0.18712121212121213,
+      "mid_snr_minus4_to_2": 0.6881818181818182,
+      "high_snr_ge_4": 0.7963636363636364,
+      "snr_0": 0.7406060606060606,
+      "snr_18": 0.7909090909090909
+    },
+    {
+      "run_name": "snr_hard_routing_quick_rescnn",
+      "display_name": "SNR hard routing",
+      "overall": 0.5416060606060606,
+      "very_low_snr_le_minus12": 0.12787878787878787,
+      "low_snr_le_minus6": 0.21356060606060606,
+      "mid_snr_minus4_to_2": 0.6881818181818182,
+      "high_snr_ge_4": 0.7963636363636364,
+      "snr_0": 0.7406060606060606,
+      "snr_18": 0.7909090909090909
+    },
+    {
+      "run_name": "iq_ap_fusion",
+      "display_name": "I/Q + A/P fusion",
+      "overall": 0.5307878787878788,
+      "very_low_snr_le_minus12": 0.09866666666666665,
+      "low_snr_le_minus6": 0.16946969696969696,
+      "mid_snr_minus4_to_2": 0.7072727272727273,
+      "high_snr_ge_4": 0.8038636363636363,
+      "snr_0": 0.7733333333333333,
+      "snr_18": 0.8121212121212121
+    },
+    {
+      "run_name": "low_snr_shrinkage_msnet",
+      "display_name": "Low-SNR shrinkage expert",
+      "overall": 0.2580909090909091,
+      "very_low_snr_le_minus12": 0.13745454545454544,
+      "low_snr_le_minus6": 0.2434090909090909,
+      "mid_snr_minus4_to_2": 0.3209090909090909,
+      "high_snr_ge_4": 0.24136363636363636,
+      "snr_0": 0.276969696969697,
+      "snr_18": 0.23939393939393938
+    },
+    {
+      "run_name": "guarded_snr_moe_shrinkage_iqap",
+      "display_name": "Guarded SNR-MoE",
+      "overall": 0.5603636363636364,
+      "very_low_snr_le_minus12": 0.13745454545454544,
+      "low_snr_le_minus6": 0.2434090909090909,
+      "mid_snr_minus4_to_2": 0.7072727272727273,
+      "high_snr_ge_4": 0.8038636363636363,
+      "snr_0": 0.7733333333333333,
+      "snr_18": 0.8121212121212121
+    }
+  ],
+  "best_by_metric": {
+    "overall": {
+      "run_name": "guarded_snr_moe_shrinkage_iqap",
+      "display_name": "Guarded SNR-MoE",
+      "value": 0.5603636363636364
+    },
+    "very_low_snr_le_minus12": {
+      "run_name": "low_snr_shrinkage_msnet",
+      "display_name": "Low-SNR shrinkage expert",
+      "value": 0.13745454545454544
+    },
+    "low_snr_le_minus6": {
+      "run_name": "low_snr_shrinkage_msnet",
+      "display_name": "Low-SNR shrinkage expert",
+      "value": 0.2434090909090909
+    },
+    "mid_snr_minus4_to_2": {
+      "run_name": "iq_ap_fusion",
+      "display_name": "I/Q + A/P fusion",
+      "value": 0.7072727272727273
+    },
+    "high_snr_ge_4": {
+      "run_name": "iq_ap_fusion",
+      "display_name": "I/Q + A/P fusion",
+      "value": 0.8038636363636363
+    },
+    "snr_0": {
+      "run_name": "iq_ap_fusion",
+      "display_name": "I/Q + A/P fusion",
+      "value": 0.7733333333333333
+    },
+    "snr_18": {
+      "run_name": "iq_ap_fusion",
+      "display_name": "I/Q + A/P fusion",
+      "value": 0.8121212121212121
+    }
+  }
+}

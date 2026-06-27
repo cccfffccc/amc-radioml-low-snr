@@ -1,0 +1,27 @@
+GPU environment notes
+=====================
+
+Install a CUDA-enabled PyTorch build first. Example for many CUDA 12.x systems:
+
+python -m pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+
+Then install the small scientific stack if missing:
+
+python -m pip install numpy matplotlib
+
+Quick CUDA check:
+
+python -c "import torch; print(torch.__version__); print(torch.cuda.is_available()); print(torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'CPU')"
+
+Expected on the GPU laptop:
+
+True
+NVIDIA GeForce RTX 4080 ...
+
+Recommended smoke test:
+
+python scripts\25_gpu_low_snr_ensemble_runner.py --seeds 42-43 --ensemble-sizes 1,2 --epochs 2 --batch-size 512 --max-train-per-group 100 --run-prefix smoke_low_snr_gpu
+
+Recommended overnight run:
+
+python scripts\25_gpu_low_snr_ensemble_runner.py --seeds 42-51 --ensemble-sizes 1,3,5,10 --epochs 30 --batch-size 512 --max-train-per-group 700 --run-prefix low_snr_shrinkage_msnet_gpu

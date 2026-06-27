@@ -1,0 +1,22 @@
+model,metric,snr_db,value
+Nearest Centroid,overall_accuracy,all,0.686111
+Nearest Centroid,accuracy_by_snr,-4,0.490683
+Nearest Centroid,accuracy_by_snr,0,0.600000
+Nearest Centroid,accuracy_by_snr,4,0.851429
+Nearest Centroid,accuracy_by_snr,8,0.769634
+Nearest Centroid,accuracy_by_snr,12,0.684492
+Nearest Centroid,accuracy_by_snr,16,0.701657
+KNN k=5,overall_accuracy,all,0.819444
+KNN k=5,accuracy_by_snr,-4,0.602484
+KNN k=5,accuracy_by_snr,0,0.632432
+KNN k=5,accuracy_by_snr,4,0.742857
+KNN k=5,accuracy_by_snr,8,0.926702
+KNN k=5,accuracy_by_snr,12,0.983957
+KNN k=5,accuracy_by_snr,16,0.994475
+Gaussian NB,overall_accuracy,all,0.741667
+Gaussian NB,accuracy_by_snr,-4,0.391304
+Gaussian NB,accuracy_by_snr,0,0.529730
+Gaussian NB,accuracy_by_snr,4,0.628571
+Gaussian NB,accuracy_by_snr,8,0.984293
+Gaussian NB,accuracy_by_snr,12,0.967914
+Gaussian NB,accuracy_by_snr,16,0.889503

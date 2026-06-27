@@ -1,0 +1,103 @@
+{
+  "run_name": "guarded_snr_moe_per_snr_seed42_43",
+  "method": "guarded SNR-MoE with per-SNR low-expert validation selection",
+  "low_experts": [
+    "low_snr_shrinkage_msnet",
+    "low_snr_shrinkage_msnet_seed43"
+  ],
+  "high_expert": "iq_ap_fusion",
+  "low_snr_upper": -6,
+  "per_snr_validation": {
+    "-20": {
+      "selected_expert": "low_snr_shrinkage_msnet",
+      "selected_val_acc": 0.09818181818181818,
+      "candidate_val_acc": {
+        "low_snr_shrinkage_msnet": 0.09818181818181818,
+        "low_snr_shrinkage_msnet_seed43": 0.09151515151515152
+      }
+    },
+    "-18": {
+      "selected_expert": "low_snr_shrinkage_msnet_seed43",
+      "selected_val_acc": 0.1096969696969697,
+      "candidate_val_acc": {
+        "low_snr_shrinkage_msnet": 0.10545454545454545,
+        "low_snr_shrinkage_msnet_seed43": 0.1096969696969697
+      }
+    },
+    "-16": {
+      "selected_expert": "low_snr_shrinkage_msnet_seed43",
+      "selected_val_acc": 0.1006060606060606,
+      "candidate_val_acc": {
+        "low_snr_shrinkage_msnet": 0.09636363636363636,
+        "low_snr_shrinkage_msnet_seed43": 0.1006060606060606
+      }
+    },
+    "-14": {
+      "selected_expert": "low_snr_shrinkage_msnet",
+      "selected_val_acc": 0.18727272727272729,
+      "candidate_val_acc": {
+        "low_snr_shrinkage_msnet": 0.18727272727272729,
+        "low_snr_shrinkage_msnet_seed43": 0.16424242424242425
+      }
+    },
+    "-12": {
+      "selected_expert": "low_snr_shrinkage_msnet",
+      "selected_val_acc": 0.19090909090909092,
+      "candidate_val_acc": {
+        "low_snr_shrinkage_msnet": 0.19090909090909092,
+        "low_snr_shrinkage_msnet_seed43": 0.18727272727272729
+      }
+    },
+    "-10": {
+      "selected_expert": "low_snr_shrinkage_msnet_seed43",
+      "selected_val_acc": 0.3333333333333333,
+      "candidate_val_acc": {
+        "low_snr_shrinkage_msnet": 0.31696969696969696,
+        "low_snr_shrinkage_msnet_seed43": 0.3333333333333333
+      }
+    },
+    "-8": {
+      "selected_expert": "low_snr_shrinkage_msnet_seed43",
+      "selected_val_acc": 0.476969696969697,
+      "candidate_val_acc": {
+        "low_snr_shrinkage_msnet": 0.45151515151515154,
+        "low_snr_shrinkage_msnet_seed43": 0.476969696969697
+      }
+    },
+    "-6": {
+      "selected_expert": "low_snr_shrinkage_msnet",
+      "selected_val_acc": 0.4703030303030303,
+      "candidate_val_acc": {
+        "low_snr_shrinkage_msnet": 0.4703030303030303,
+        "low_snr_shrinkage_msnet_seed43": 0.46424242424242423
+      }
+    }
+  },
+  "test_acc": 0.5597878787878788,
+  "very_low_snr_acc": 0.13260606060606062,
+  "low_snr_acc": 0.24196969696969695,
+  "mid_snr_acc": 0.7072727272727273,
+  "high_snr_acc": 0.8038636363636363,
+  "accuracy_by_snr": {
+    "-20": 0.09878787878787879,
+    "-18": 0.1,
+    "-16": 0.10121212121212121,
+    "-14": 0.16303030303030303,
+    "-12": 0.2,
+    "-10": 0.3327272727272727,
+    "-8": 0.48,
+    "-6": 0.46,
+    "-4": 0.5896969696969697,
+    "-2": 0.6890909090909091,
+    "0": 0.7733333333333333,
+    "2": 0.776969696969697,
+    "4": 0.7945454545454546,
+    "6": 0.8054545454545454,
+    "8": 0.803030303030303,
+    "10": 0.8042424242424242,
+    "12": 0.7975757575757576,
+    "14": 0.8048484848484848,
+    "16": 0.8090909090909091,
+    "18": 0.8121212121212121
+  }
+}

@@ -1,0 +1,2684 @@
+{
+  "num_keys": 220,
+  "modulations": [
+    "8PSK",
+    "AM-DSB",
+    "AM-SSB",
+    "BPSK",
+    "CPFSK",
+    "GFSK",
+    "PAM4",
+    "QAM16",
+    "QAM64",
+    "QPSK",
+    "WBFM"
+  ],
+  "snrs_db": [
+    -20,
+    -18,
+    -16,
+    -14,
+    -12,
+    -10,
+    -8,
+    -6,
+    -4,
+    -2,
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18
+  ],
+  "num_modulations": 11,
+  "num_snrs": 20,
+  "total_examples": 220000,
+  "total_array_bytes": 225280000,
+  "key_summaries": [
+    {
+      "modulation": "8PSK",
+      "snr_db": -20,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "8PSK",
+      "snr_db": -18,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "8PSK",
+      "snr_db": -16,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "8PSK",
+      "snr_db": -14,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "8PSK",
+      "snr_db": -12,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "8PSK",
+      "snr_db": -10,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "8PSK",
+      "snr_db": -8,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "8PSK",
+      "snr_db": -6,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "8PSK",
+      "snr_db": -4,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "8PSK",
+      "snr_db": -2,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "8PSK",
+      "snr_db": 0,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "8PSK",
+      "snr_db": 2,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "8PSK",
+      "snr_db": 4,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "8PSK",
+      "snr_db": 6,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "8PSK",
+      "snr_db": 8,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "8PSK",
+      "snr_db": 10,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "8PSK",
+      "snr_db": 12,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "8PSK",
+      "snr_db": 14,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "8PSK",
+      "snr_db": 16,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "8PSK",
+      "snr_db": 18,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-DSB",
+      "snr_db": -20,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-DSB",
+      "snr_db": -18,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-DSB",
+      "snr_db": -16,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-DSB",
+      "snr_db": -14,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-DSB",
+      "snr_db": -12,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-DSB",
+      "snr_db": -10,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-DSB",
+      "snr_db": -8,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-DSB",
+      "snr_db": -6,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-DSB",
+      "snr_db": -4,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-DSB",
+      "snr_db": -2,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-DSB",
+      "snr_db": 0,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-DSB",
+      "snr_db": 2,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-DSB",
+      "snr_db": 4,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-DSB",
+      "snr_db": 6,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-DSB",
+      "snr_db": 8,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-DSB",
+      "snr_db": 10,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-DSB",
+      "snr_db": 12,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-DSB",
+      "snr_db": 14,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-DSB",
+      "snr_db": 16,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-DSB",
+      "snr_db": 18,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-SSB",
+      "snr_db": -20,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-SSB",
+      "snr_db": -18,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-SSB",
+      "snr_db": -16,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-SSB",
+      "snr_db": -14,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-SSB",
+      "snr_db": -12,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-SSB",
+      "snr_db": -10,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-SSB",
+      "snr_db": -8,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-SSB",
+      "snr_db": -6,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-SSB",
+      "snr_db": -4,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-SSB",
+      "snr_db": -2,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-SSB",
+      "snr_db": 0,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-SSB",
+      "snr_db": 2,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-SSB",
+      "snr_db": 4,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-SSB",
+      "snr_db": 6,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-SSB",
+      "snr_db": 8,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-SSB",
+      "snr_db": 10,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-SSB",
+      "snr_db": 12,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-SSB",
+      "snr_db": 14,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-SSB",
+      "snr_db": 16,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "AM-SSB",
+      "snr_db": 18,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "BPSK",
+      "snr_db": -20,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "BPSK",
+      "snr_db": -18,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "BPSK",
+      "snr_db": -16,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "BPSK",
+      "snr_db": -14,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "BPSK",
+      "snr_db": -12,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "BPSK",
+      "snr_db": -10,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "BPSK",
+      "snr_db": -8,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "BPSK",
+      "snr_db": -6,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "BPSK",
+      "snr_db": -4,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "BPSK",
+      "snr_db": -2,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "BPSK",
+      "snr_db": 0,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "BPSK",
+      "snr_db": 2,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "BPSK",
+      "snr_db": 4,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "BPSK",
+      "snr_db": 6,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "BPSK",
+      "snr_db": 8,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "BPSK",
+      "snr_db": 10,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "BPSK",
+      "snr_db": 12,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "BPSK",
+      "snr_db": 14,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "BPSK",
+      "snr_db": 16,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "BPSK",
+      "snr_db": 18,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "CPFSK",
+      "snr_db": -20,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "CPFSK",
+      "snr_db": -18,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "CPFSK",
+      "snr_db": -16,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "CPFSK",
+      "snr_db": -14,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "CPFSK",
+      "snr_db": -12,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "CPFSK",
+      "snr_db": -10,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "CPFSK",
+      "snr_db": -8,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "CPFSK",
+      "snr_db": -6,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "CPFSK",
+      "snr_db": -4,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "CPFSK",
+      "snr_db": -2,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "CPFSK",
+      "snr_db": 0,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "CPFSK",
+      "snr_db": 2,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "CPFSK",
+      "snr_db": 4,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "CPFSK",
+      "snr_db": 6,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "CPFSK",
+      "snr_db": 8,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "CPFSK",
+      "snr_db": 10,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "CPFSK",
+      "snr_db": 12,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "CPFSK",
+      "snr_db": 14,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "CPFSK",
+      "snr_db": 16,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "CPFSK",
+      "snr_db": 18,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "GFSK",
+      "snr_db": -20,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "GFSK",
+      "snr_db": -18,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "GFSK",
+      "snr_db": -16,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "GFSK",
+      "snr_db": -14,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "GFSK",
+      "snr_db": -12,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "GFSK",
+      "snr_db": -10,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "GFSK",
+      "snr_db": -8,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "GFSK",
+      "snr_db": -6,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "GFSK",
+      "snr_db": -4,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "GFSK",
+      "snr_db": -2,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "GFSK",
+      "snr_db": 0,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "GFSK",
+      "snr_db": 2,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "GFSK",
+      "snr_db": 4,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "GFSK",
+      "snr_db": 6,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "GFSK",
+      "snr_db": 8,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "GFSK",
+      "snr_db": 10,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "GFSK",
+      "snr_db": 12,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "GFSK",
+      "snr_db": 14,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "GFSK",
+      "snr_db": 16,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "GFSK",
+      "snr_db": 18,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "PAM4",
+      "snr_db": -20,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "PAM4",
+      "snr_db": -18,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "PAM4",
+      "snr_db": -16,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "PAM4",
+      "snr_db": -14,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "PAM4",
+      "snr_db": -12,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "PAM4",
+      "snr_db": -10,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "PAM4",
+      "snr_db": -8,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "PAM4",
+      "snr_db": -6,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "PAM4",
+      "snr_db": -4,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "PAM4",
+      "snr_db": -2,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "PAM4",
+      "snr_db": 0,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "PAM4",
+      "snr_db": 2,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "PAM4",
+      "snr_db": 4,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "PAM4",
+      "snr_db": 6,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "PAM4",
+      "snr_db": 8,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "PAM4",
+      "snr_db": 10,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "PAM4",
+      "snr_db": 12,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "PAM4",
+      "snr_db": 14,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "PAM4",
+      "snr_db": 16,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "PAM4",
+      "snr_db": 18,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM16",
+      "snr_db": -20,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM16",
+      "snr_db": -18,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM16",
+      "snr_db": -16,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM16",
+      "snr_db": -14,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM16",
+      "snr_db": -12,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM16",
+      "snr_db": -10,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM16",
+      "snr_db": -8,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM16",
+      "snr_db": -6,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM16",
+      "snr_db": -4,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM16",
+      "snr_db": -2,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM16",
+      "snr_db": 0,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM16",
+      "snr_db": 2,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM16",
+      "snr_db": 4,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM16",
+      "snr_db": 6,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM16",
+      "snr_db": 8,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM16",
+      "snr_db": 10,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM16",
+      "snr_db": 12,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM16",
+      "snr_db": 14,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM16",
+      "snr_db": 16,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM16",
+      "snr_db": 18,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM64",
+      "snr_db": -20,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM64",
+      "snr_db": -18,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM64",
+      "snr_db": -16,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM64",
+      "snr_db": -14,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM64",
+      "snr_db": -12,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM64",
+      "snr_db": -10,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM64",
+      "snr_db": -8,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM64",
+      "snr_db": -6,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM64",
+      "snr_db": -4,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM64",
+      "snr_db": -2,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM64",
+      "snr_db": 0,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM64",
+      "snr_db": 2,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM64",
+      "snr_db": 4,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM64",
+      "snr_db": 6,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM64",
+      "snr_db": 8,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM64",
+      "snr_db": 10,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM64",
+      "snr_db": 12,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM64",
+      "snr_db": 14,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM64",
+      "snr_db": 16,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QAM64",
+      "snr_db": 18,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QPSK",
+      "snr_db": -20,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QPSK",
+      "snr_db": -18,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QPSK",
+      "snr_db": -16,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QPSK",
+      "snr_db": -14,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QPSK",
+      "snr_db": -12,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QPSK",
+      "snr_db": -10,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QPSK",
+      "snr_db": -8,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QPSK",
+      "snr_db": -6,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QPSK",
+      "snr_db": -4,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QPSK",
+      "snr_db": -2,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QPSK",
+      "snr_db": 0,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QPSK",
+      "snr_db": 2,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QPSK",
+      "snr_db": 4,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QPSK",
+      "snr_db": 6,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QPSK",
+      "snr_db": 8,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QPSK",
+      "snr_db": 10,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QPSK",
+      "snr_db": 12,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QPSK",
+      "snr_db": 14,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QPSK",
+      "snr_db": 16,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "QPSK",
+      "snr_db": 18,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "WBFM",
+      "snr_db": -20,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "WBFM",
+      "snr_db": -18,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "WBFM",
+      "snr_db": -16,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "WBFM",
+      "snr_db": -14,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "WBFM",
+      "snr_db": -12,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "WBFM",
+      "snr_db": -10,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "WBFM",
+      "snr_db": -8,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "WBFM",
+      "snr_db": -6,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "WBFM",
+      "snr_db": -4,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "WBFM",
+      "snr_db": -2,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "WBFM",
+      "snr_db": 0,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "WBFM",
+      "snr_db": 2,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "WBFM",
+      "snr_db": 4,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "WBFM",
+      "snr_db": 6,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "WBFM",
+      "snr_db": 8,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "WBFM",
+      "snr_db": 10,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "WBFM",
+      "snr_db": 12,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "WBFM",
+      "snr_db": 14,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "WBFM",
+      "snr_db": 16,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    },
+    {
+      "modulation": "WBFM",
+      "snr_db": 18,
+      "shape": [
+        1000,
+        2,
+        128
+      ],
+      "dtype": "float32",
+      "examples": 1000,
+      "bytes": 1024000
+    }
+  ]
+}
